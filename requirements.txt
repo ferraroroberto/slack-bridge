@@ -1,0 +1,4 @@
+slack_sdk>=3.27
+pystray>=0.19
+Pillow>=10.0
+pytest>=8.0

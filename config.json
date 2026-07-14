@@ -1,0 +1,15 @@
+{
+  "allowed_users": ["U0B71PQEL6S"],
+  "allowed_channels": [],
+  "command_allowlist": {
+    "/system-map": "E:/automation/fleet-config",
+    "/issue-triage": "E:/automation/fleet-config",
+    "/issue-start": "E:/automation/fleet-config",
+    "!note": "E:/automation/life-os"
+  },
+  "default_repo": "E:/automation/fleet-config",
+  "fleet_config_path": "E:/automation/fleet-config",
+  "claude_cmd": "claude",
+  "claude_timeout_s": 1800,
+  "reply_chunk_chars": 3900
+}

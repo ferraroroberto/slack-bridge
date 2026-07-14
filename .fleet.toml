@@ -1,0 +1,5 @@
+# Architecture-map card for /system-map (schema: fleet-config/architecture/README.md)
+layer       = "enabling"
+icon        = "🌉"
+description = "Local Slack→fleet bridge: DM the bot → claude -p runs on this machine → reply streams back in-thread (Socket Mode, DM-only + allowlist)."
+chips       = ["Socket Mode", "claude -p"]
