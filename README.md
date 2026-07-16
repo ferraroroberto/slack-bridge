@@ -83,6 +83,7 @@ Logs: `state/bridge.log` (rotating; the tray runs under `pythonw`, so there is n
 | `command_allowlist` | Mode-A first-token → repo cwd map. Also gates which commands exist at all. |
 | `default_repo` | Mode-B (open chat) working directory. |
 | `fleet_config_path` | Where `slack_notify.py` + its venv live. |
+| `claude_cmd` | Override for the `claude` executable/wrapper to invoke (default `claude`). |
 | `claude_timeout_s` | Hard cap per `claude -p` run (default 1800). |
 | `reply_chunk_chars` | Slack reply chunk size (default 3900). |
 
