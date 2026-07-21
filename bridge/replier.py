@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import logging
 import subprocess
+import sys
 from typing import List
 
 from .config import Config
@@ -34,6 +35,7 @@ def post(config: Config, channel: str, thread_ts: str, text: str) -> bool:
             input=text.encode("utf-8"),
             capture_output=True,
             timeout=30,
+            creationflags=subprocess.CREATE_NO_WINDOW if sys.platform == "win32" else 0,
         )
     except (subprocess.TimeoutExpired, OSError) as exc:
         logger.error("❌ slack_notify launch failed: %s", exc)

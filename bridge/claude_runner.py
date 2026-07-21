@@ -14,6 +14,7 @@ import json
 import logging
 import shutil
 import subprocess
+import sys
 from dataclasses import dataclass
 from typing import List, Optional
 
@@ -93,6 +94,7 @@ def run_claude(
             capture_output=True,
             timeout=timeout_s,
             env=env,
+            creationflags=subprocess.CREATE_NO_WINDOW if sys.platform == "win32" else 0,
         )
     except subprocess.TimeoutExpired:
         logger.error("❌ claude timed out after %ss", timeout_s)
